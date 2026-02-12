@@ -1,0 +1,37 @@
+{
+  "name": "harman-aktar",
+  "version": "1.0.0",
+  "description": "İzmit Şifa Aktarı için modern-botanik temalı Next.js vitrini",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "keywords": [
+    "nextjs",
+    "aktar",
+    "tailwind",
+    "framer-motion",
+    "izmit"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "framer-motion": "^12.34.0",
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.1",
+    "@types/react": "^19.0.10",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^10.0.0",
+    "eslint-config-next": "15.2.3",
+    "postcss": "^8.4.49",
+    "tailwindcss": "3.4.17",
+    "typescript": "^5.7.3"
+  }
+}
